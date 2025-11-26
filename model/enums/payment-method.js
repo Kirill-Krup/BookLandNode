@@ -1,0 +1,6 @@
+module.exports = Object.freeze({
+  DEBIT_CARD: 'DEBIT_CARD',
+  ELECTRONICS_PURCHASE: 'ELECTRONICS_PURCHASE',
+  PURSE: 'PURSE',
+});
+
